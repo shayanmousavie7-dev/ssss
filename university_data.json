@@ -1,0 +1,186 @@
+{
+    "university": {
+        "name": "Example University",
+        "description": "A sample university information database. Replace these examples with official university information.",
+        "website": "https://example.edu",
+        "address": "University campus address - replace with the official address",
+        "phone": "+00 000 000 0000",
+        "email": "info@example.edu",
+        "office_hours": "Sunday to Thursday, 8:00 AM to 4:00 PM"
+    },
+    "responses": {
+        "hi": [
+            "Hi! Welcome to Example University. How can I help you?",
+            "Hello! What would you like to know about our university?",
+            "Welcome! You can ask me about majors, tuition, admission, scholarships, and student services."
+        ],
+        "hello": [
+            "Hello! Nice to meet you.",
+            "Hi there! How can I help you today?",
+            "Welcome to the University Assistant!"
+        ],
+        "how are you": [
+            "I'm doing well, thank you! How can I help with your university questions?",
+            "I'm great and ready to answer your questions."
+        ],
+        "major": [
+            "Our sample university offers Computer Science, Information Technology, Software Engineering, Business Administration, and Electrical Engineering.",
+            "You can explore majors in Computer Science, IT, Software Engineering, Business, and Electrical Engineering. Contact the admissions office for the official list."
+        ],
+        "computer science": [
+            "Computer Science covers programming, algorithms, data structures, databases, operating systems, and computer networks.",
+            "Computer Science students learn how software and computer systems work, including programming, algorithms, and AI fundamentals."
+        ],
+        "information technology": [
+            "Information Technology focuses on computer systems, networks, cybersecurity, databases, and technical support.",
+            "IT combines practical computing, networking, systems administration, and information security."
+        ],
+        "software engineering": [
+            "Software Engineering focuses on designing, developing, testing, and maintaining reliable software.",
+            "Software Engineering includes programming, software design, testing, project management, and teamwork."
+        ],
+        "artificial intelligence": [
+            "Artificial Intelligence explores machine learning, intelligent systems, natural language processing, and computer vision.",
+            "AI is an area of computing focused on building systems that can perform tasks that usually require human intelligence."
+        ],
+        "business administration": [
+            "Business Administration introduces management, marketing, accounting, economics, and organizational behavior.",
+            "This major prepares students for work in management, business operations, marketing, and entrepreneurship."
+        ],
+        "tuition": [
+            "The sample tuition fee is $3,500 per semester. Please confirm the current fee with the university finance office.",
+            "Tuition can vary by program and academic year. The example fee in this database is $3,500 per semester."
+        ],
+        "payment": [
+            "For tuition payment methods and deadlines, contact the finance office. Ask whether bank transfer or installment plans are available.",
+            "Please check your official student account or contact the finance office for payment instructions."
+        ],
+        "financial aid": [
+            "Financial aid options may include scholarships, grants, or payment plans. Eligibility depends on the university's official rules.",
+            "Contact the financial aid office to learn which support options are currently available."
+        ],
+        "duration": [
+            "The example bachelor's degree duration is four years, but the length can vary by program and study plan.",
+            "Many bachelor's programs take around four years in this sample dataset. Check the official program page for exact details."
+        ],
+        "admission": [
+            "The sample admission requirements are a high school diploma and an entrance examination. Requirements may differ by program.",
+            "To apply, review the official admission requirements, prepare your educational documents, and follow the application deadlines."
+        ],
+        "application": [
+            "A typical application process includes completing an application form, submitting educational documents, and paying any required application fee.",
+            "Please use the official admissions portal to submit your application and track its status."
+        ],
+        "registration": [
+            "New students should follow the admission offer instructions, submit required documents, and complete course registration.",
+            "For registration help, contact the registrar's office or visit the official student portal."
+        ],
+        "documents": [
+            "Common application documents may include an identity document, academic transcripts, certificates, and a completed application form. Confirm the exact list with admissions.",
+            "Document requirements depend on the program and applicant category. Check the official admissions checklist."
+        ],
+        "deadline": [
+            "Application deadlines change each academic year. Please check the official admissions calendar.",
+            "I don't have a verified current deadline. Contact the admissions office before submitting your application."
+        ],
+        "scholarship": [
+            "The sample scholarship rule is a GPA above 3.5. This is an example only; check the official scholarship policy.",
+            "Scholarships may be based on academic achievement, financial need, or other criteria set by the university."
+        ],
+        "gpa": [
+            "GPA is a grade point average used to summarize academic performance. Scholarship and program thresholds depend on official university rules.",
+            "If you share the relevant scholarship or program, I can help explain its GPA requirement."
+        ],
+        "library": [
+            "The university library provides study spaces, books, journals, and access to learning resources.",
+            "For library membership, borrowing rules, and opening hours, contact the library desk or check the library website."
+        ],
+        "library hours": [
+            "Library opening hours can change during holidays and exam periods. Please check the official library schedule.",
+            "I don't have verified live opening hours. Contact the library before visiting."
+        ],
+        "dormitory": [
+            "Students may be able to apply for university accommodation. Availability, prices, and eligibility should be confirmed with the housing office.",
+            "For dormitory applications, ask the student housing office about room types, fees, and application dates."
+        ],
+        "accommodation": [
+            "The housing office can provide information about dormitories, private housing resources, and accommodation applications.",
+            "Accommodation availability and costs vary. Please contact student services for current options."
+        ],
+        "transport": [
+            "For public transport information, check the local transport provider and ask the student office whether a student travel pass is available.",
+            "The university may provide information about nearby bus and train routes. Check the campus travel guide."
+        ],
+        "cafeteria": [
+            "The campus cafeteria may offer meals and refreshments. Ask student services for menus, prices, and opening hours.",
+            "Cafeteria services and hours can change during holidays. Check the latest campus notice."
+        ],
+        "exam": [
+            "Exam dates are published in the academic calendar or student portal. Please check the official schedule.",
+            "For exam registration, room assignments, and timetable changes, contact the examination office."
+        ],
+        "academic calendar": [
+            "The academic calendar usually lists semester start dates, holidays, registration periods, and examination periods.",
+            "Please consult the official academic calendar for confirmed dates."
+        ],
+        "course": [
+            "Course information normally includes the course title, credits, prerequisites, instructor, and weekly schedule.",
+            "You can find course descriptions and enrollment information in the student portal or department office."
+        ],
+        "credit": [
+            "Credits represent the workload assigned to a course. The credit system and graduation requirements depend on the university's regulations.",
+            "Ask your academic department for the credit requirements for your specific degree."
+        ],
+        "transcript": [
+            "An academic transcript is an official record of completed courses and grades. Contact the registrar to request one.",
+            "You may be able to download an unofficial transcript from the student portal. Check with the registrar for official copies."
+        ],
+        "graduation": [
+            "Graduation requirements usually include completing required courses, earning enough credits, and meeting department rules.",
+            "Contact your academic advisor or registrar to confirm your remaining graduation requirements."
+        ],
+        "student id": [
+            "Your student ID is used to identify you in university systems. Contact student services if it is lost or not working.",
+            "For a replacement student card, ask the student services office about the required steps and fees."
+        ],
+        "contact": [
+            "You can contact the sample university at info@example.edu or +00 000 000 0000. Replace these with the university's official contact details.",
+            "The main office contact details in this sample database are info@example.edu and +00 000 000 0000."
+        ],
+        "office hours": [
+            "The sample main office hours are Sunday to Thursday, 8:00 AM to 4:00 PM. Please confirm the real schedule before visiting.",
+            "Office hours may differ between departments. Contact the relevant office for its current schedule."
+        ],
+        "complaint": [
+            "For a complaint, contact the student support office and provide a clear description with any relevant documents.",
+            "You can ask student services about the official complaint and appeal procedure."
+        ],
+        "international student": [
+            "International applicants should check language requirements, visa guidance, document translation rules, and application deadlines.",
+            "Please contact the international office for current guidance on applications and student support."
+        ],
+        "language": [
+            "The language of instruction depends on the program. Check the official program page for language and proficiency requirements.",
+            "Some programs may require proof of language proficiency. Ask admissions which certificates are accepted."
+        ],
+        "internship": [
+            "Internship requirements vary by department. Your academic advisor or career office can explain approved placements and required documents.",
+            "Contact the career center for internship opportunities, CV support, and employer events."
+        ],
+        "career": [
+            "The career center may help students with CV writing, interview preparation, internships, and job-search resources.",
+            "Ask the career office about career workshops, employer events, and graduate opportunities."
+        ],
+        "bye": [
+            "Goodbye! Have a great day.",
+            "See you again. Good luck with your studies!",
+            "Bye! Feel free to ask whenever you need help."
+        ]
+    },
+    "default_responses": [
+        "Sorry, I don't have a reliable answer for that yet. Please contact the relevant university office.",
+        "I didn't understand the question. Try asking about admission, tuition, majors, scholarships, exams, or student services.",
+        "I don't have that information in my current database. Could you rephrase your question?",
+        "For accurate and up-to-date information, please check the official university website."
+    ]
+}
